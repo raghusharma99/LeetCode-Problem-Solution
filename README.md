@@ -165,4 +165,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/raghusharma99/LeetCode-Problem-Solution/tree/master/0112-path-sum) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/raghusharma99/LeetCode-Problem-Solution/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
